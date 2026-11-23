@@ -100,12 +100,12 @@ PAST = [
     ("Václav Havel", "“The Power of the Powerless”", "1978", "prg-s2e1-havel.pdf"),
     ("Susan Sontag", "“Fascinating Fascism”", "1975", "prg-s2e2-sontag.pdf"),
     ("Martin Luther", "<em>To the Christian Nobility of the German Nation</em>", "1520", "prg-s2e3-luther.pdf"),
+    ("Val Plumwood &amp; Nick Bostrom", "“Being Prey” + “The Fable of the Dragon-Tyrant”", "1996 / 2005", "prg-s2e4-plumwood-bostrom.pdf"),
 ]
 
 UPCOMING = [
     ("Nick Land", "“The Dark Enlightenment,” Part 1", "2012"),
     ("Amia Srinivasan", "“Talking to My Students About Porn”", "2021"),
-    ("Val Plumwood &amp; Nick Bostrom", "“Being Prey” + “The Fable of the Dragon-Tyrant”", "1996 / 2005"),
     ("Marquis de Sade", "“Yet Another Effort, Frenchmen, If You Would Become Republicans”", "1795"),
     ("Ayn Rand", "“The Objectivist Ethics”", "1961"),
     ("Timothy Leary", "“Start Your Own Religion”", "1967"),
