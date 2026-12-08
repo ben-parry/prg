@@ -101,6 +101,9 @@ PAST = [
     ("Susan Sontag", "“Fascinating Fascism”", "1975", "prg-s2e2-sontag.pdf"),
     ("Martin Luther", "<em>To the Christian Nobility of the German Nation</em>", "1520", "prg-s2e3-luther.pdf"),
     ("Val Plumwood &amp; Nick Bostrom", "“Being Prey” + “The Fable of the Dragon-Tyrant”", "1996 / 2005", "prg-s2e4-plumwood-bostrom.pdf"),
+    ("Friedrich Nietzsche", "<em>On the Genealogy of Morals</em>, First Essay", "1887", "prg-s2e5-nietzsche.pdf"),
+    ("Wilhelm Reich", "<em>The Sexual Revolution</em>, Chapter I", "1936", "prg-s2e6-reich.pdf",
+     "+ Preface to the Second Edition (optional)", "prg-s2e6-reich-optional.pdf"),
 ]
 
 UPCOMING = [
@@ -111,7 +114,6 @@ UPCOMING = [
     ("Timothy Leary", "“Start Your Own Religion”", "1967"),
     ("Camille Paglia", "“Rape and Modern Sex War”", "1991"),
     ("Leon Trotsky", "“Their Morals and Ours”", "1938"),
-    ("Friedrich Nietzsche", "<em>On the Genealogy of Morals</em>, First Essay", "1887"),
     ("Anonymous", "<em>The Gospel of Thomas</em>", "c. 100"),
 ]
 
@@ -120,8 +122,10 @@ def items(rows, linked):
     out = []
     for row in rows:
         if linked:
-            a, t, y, f = row
+            a, t, y, f, *extra = row
             what = f'<a class="what" href="{f}">{t}</a>'
+            if extra:  # optional companion reading: (label, file)
+                what += f' <a class="what" href="{extra[1]}">{extra[0]}</a>'
         else:
             a, t, y = row
             what = f'<span class="what">{t}</span>'
