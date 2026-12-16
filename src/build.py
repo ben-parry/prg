@@ -105,6 +105,7 @@ PAST = [
     ("Wilhelm Reich", "<em>The Sexual Revolution</em>, Chapter I", "1936", "prg-s2e6-reich.pdf",
      "+ Preface to the Second Edition (optional)", "prg-s2e6-reich-optional.pdf"),
     ("Hahn, Neurath &amp; Carnap", "“The Scientific Conception of the World: The Vienna Circle”", "1929", "prg-s2e7-vienna-circle.pdf"),
+    ("Martin Heidegger", "“The Age of the World Picture”", "1938", "prg-s2e8-heidegger.pdf"),
 ]
 
 UPCOMING = [
