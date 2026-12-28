@@ -106,6 +106,7 @@ PAST = [
      "+ Preface to the Second Edition (optional)", "prg-s2e6-reich-optional.pdf"),
     ("Hahn, Neurath &amp; Carnap", "“The Scientific Conception of the World: The Vienna Circle”", "1929", "prg-s2e7-vienna-circle.pdf"),
     ("Martin Heidegger", "“The Age of the World Picture”", "1938", "prg-s2e8-heidegger.pdf"),
+    ("William James", "“Habit,” from <em>The Principles of Psychology</em>", "1890", "prg-s2e9-james.pdf"),
 ]
 
 UPCOMING = [
