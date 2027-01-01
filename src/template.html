@@ -210,6 +210,9 @@
     .tier.supporter .btn { background-color: var(--lapis); border-color: var(--lapis); }
     .tier.supporter .btn:hover { background-color: var(--lapis-hover); }
     .tier.supporter .price { color: var(--lapis); }
+    .manage { margin-top: -0.4rem; text-align: center; font-size: 0.85rem; }
+    .manage a { color: var(--text-light); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; }
+    .manage a:hover { color: var(--text); }
 
     hr {
       border: none;
@@ -233,6 +236,8 @@
       .page.top { padding-top: 4rem; }
       .header h1 { font-size: 2.4rem; }
       .tiers { grid-template-columns: 1fr 1fr; gap: 1.25rem; }
+      .tier.supporter { grid-area: 1 / 2; }
+      .manage { grid-area: 2 / 1; margin-top: -0.65rem; }
       .btn { width: auto; display: inline-block; }
       .banner { --s: 1; }
     }
@@ -284,6 +289,7 @@
           <p>Monthly dues for active members at $25 a month. Cancel anytime.</p>
           <a href="https://buy.stripe.com/7sYeVedp25LKcfr9UQ4sE08" class="btn">Become a Member</a>
         </div>
+        <p class="manage"><a href="https://billing.stripe.com/p/login/00wdRagBe8XW93fc2Y4sE00">Manage Membership</a></p>
 
         <div class="tier supporter">
           <h3>PRG Supporter Fund</h3>
